@@ -28,7 +28,7 @@ jobs:
       - name: Validate Cloudflare public build
         run: |
           node --test scripts/build-cloudflare.test.mjs
-          node scripts/build-cloudflare.mjs --base-url https://season-atlas.ryuya-suginaka.workers.dev/
+          node scripts/build-cloudflare.mjs --base-url https://voyager.ryuya-suginaka.workers.dev/
 
   deploy:
     needs: validate

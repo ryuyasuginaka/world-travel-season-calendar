@@ -10,6 +10,6 @@
 // =====================================================================
 const SITE_CONFIG = {
   version: '0.3.0-alpha',
-  name: 'SEASON ATLAS',
+  name: 'VOYAGER',
   baseUrl: 'https://ryuyasuginaka.github.io/world-travel-season-calendar/',
 };

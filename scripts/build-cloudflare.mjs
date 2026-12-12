@@ -46,7 +46,7 @@ export function transformHome(source, base) {
   const metadata = [
     `<link rel="canonical" href="${base}">`,
     '<meta property="og:type" content="website">',
-    '<meta property="og:site_name" content="SEASON ATLAS">',
+    '<meta property="og:site_name" content="VOYAGER">',
     `<meta property="og:title" content="${title}">`,
     `<meta property="og:description" content="${description}">`,
     `<meta property="og:url" content="${base}">`,
@@ -116,7 +116,7 @@ export async function createBundle(root, baseUrl) {
     `baseUrl: '${LEGACY_URL}'`, `baseUrl: '${base}'`, 1, 'Site base URL'));
   bundle.set('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${base}sitemap.xml\n`);
   bundle.set('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n  <url><loc>${base}</loc></url>\n  <url><loc>${base}travel</loc></url>\n</urlset>\n`);
-  bundle.set('404.html', '<!doctype html>\n<html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>ページが見つかりません — SEASON ATLAS</title><body><main><h1>ページが見つかりませんでした。</h1><p>旅の入口から、もう一度探してみてください。</p><a href="/">SEASON ATLAS ホームへ</a></main></body></html>\n');
+  bundle.set('404.html', '<!doctype html>\n<html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>ページが見つかりません — VOYAGER</title><body><main><h1>ページが見つかりませんでした。</h1><p>旅の入口から、もう一度探してみてください。</p><a href="/">VOYAGER ホームへ</a></main></body></html>\n');
 
   ensure(bundle.size === COPY_FILES.length + GENERATED_FILES.length, 'Unexpected bundle file count.');
   for (const [file, content] of bundle) {

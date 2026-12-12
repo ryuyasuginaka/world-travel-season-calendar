@@ -8,7 +8,7 @@ import { normalizeBaseUrl, createBundle, transformHome, transformTools, transfor
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const text = file => readFile(`${root}/${file}`, 'utf8');
-const base = 'https://season-atlas.ryuya-suginaka.workers.dev/';
+const base = 'https://voyager.ryuya-suginaka.workers.dev/';
 
 test('requires a plain public HTTPS origin', () => {
   assert.equal(normalizeBaseUrl(base.slice(0, -1)), base);

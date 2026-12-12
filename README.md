@@ -1,4 +1,4 @@
-# 🧭 SEASON ATLAS — 旅のきっかけを見つける旅行ポータル
+# 🧭 VOYAGER — 旅のきっかけを見つける旅行ポータル
 
 > **行き先は、まだなくていい。**
 > 季節・気分・偶然から旅を探し、世界62地域のカレンダーと旅ルーレットで計画を具体化する旅行ポータル。
@@ -8,7 +8,7 @@
 [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 ![Status](https://img.shields.io/badge/status-alpha-orange)
 
-**公開ホーム: https://season-atlas.ryuya-suginaka.workers.dev/**
+**公開ホーム: https://voyager.ryuya-suginaka.workers.dev/**
 
 **従来の旅行ツール: https://ryuyasuginaka.github.io/world-travel-season-calendar/**
 
@@ -34,7 +34,7 @@ python3 -m http.server 4179 --bind 127.0.0.1
 Cloudflare用の公開ファイルは次のコマンドで `dist/` に生成します（Node.jsが必要、追加のビルド依存なし）。
 
 ```bash
-node scripts/build-cloudflare.mjs --base-url https://season-atlas.ryuya-suginaka.workers.dev/
+node scripts/build-cloudflare.mjs --base-url https://voyager.ryuya-suginaka.workers.dev/
 # 初回はCloudflareへログイン済みのWranglerを使用
 npx wrangler@4.130.0 deploy
 ```
